@@ -1,0 +1,134 @@
+{
+  "schema": 1,
+  "id": "vector.controls",
+  "name": "Vector Controls",
+  "author": "blackfigure0",
+  "license": "GPL-3.0-only",
+  "version": "0.1.0",
+  "sdk": ">=0.1.30 <0.2.0",
+  "abi": 1,
+  "entry": {
+    "windows-x86": "bin/mod.dll"
+  },
+  "settings": {
+    "enabled": {
+      "type": "bool",
+      "name": "Custom controls",
+      "default": true
+    },
+    "background": {
+      "type": "bool",
+      "name": "Input in background",
+      "default": false
+    },
+    "up": {
+      "type": "string",
+      "name": "Up",
+      "max_length": 24,
+      "default": "87"
+    },
+    "left": {
+      "type": "string",
+      "name": "Left",
+      "max_length": 24,
+      "default": "65"
+    },
+    "down": {
+      "type": "string",
+      "name": "Down",
+      "max_length": 24,
+      "default": "83"
+    },
+    "right": {
+      "type": "string",
+      "name": "Right",
+      "max_length": 24,
+      "default": "68"
+    },
+    "shoot": {
+      "type": "string",
+      "name": "Shoot",
+      "max_length": 24,
+      "default": "81"
+    },
+    "match-ui": {
+      "type": "string",
+      "name": "Show match UI",
+      "max_length": 24,
+      "default": "default"
+    },
+    "player-names": {
+      "type": "string",
+      "name": "Show player names",
+      "max_length": 24,
+      "default": "default"
+    },
+    "spectator-camera": {
+      "type": "string",
+      "name": "Toggle spectator camera",
+      "max_length": 24,
+      "default": "default"
+    },
+    "spectator-left": {
+      "type": "string",
+      "name": "Spectator left or previous",
+      "max_length": 24,
+      "default": "default"
+    },
+    "spectator-right": {
+      "type": "string",
+      "name": "Spectator right or next",
+      "max_length": 24,
+      "default": "default"
+    },
+    "spectator-up": {
+      "type": "string",
+      "name": "Spectator up",
+      "max_length": 24,
+      "default": "default"
+    },
+    "spectator-down": {
+      "type": "string",
+      "name": "Spectator down",
+      "max_length": 24,
+      "default": "default"
+    },
+    "spectator-camera-alternate": {
+      "type": "string",
+      "name": "Spectator camera alternate binding",
+      "max_length": 24,
+      "default": "default"
+    },
+    "spectator-left-alternate": {
+      "type": "string",
+      "name": "Spectator left or previous alternate binding",
+      "max_length": 24,
+      "default": "default"
+    },
+    "spectator-right-alternate": {
+      "type": "string",
+      "name": "Spectator right or next alternate binding",
+      "max_length": 24,
+      "default": "default"
+    },
+    "spectator-up-alternate": {
+      "type": "string",
+      "name": "Spectator up alternate binding",
+      "max_length": 24,
+      "default": "default"
+    },
+    "spectator-down-alternate": {
+      "type": "string",
+      "name": "Spectator down alternate binding",
+      "max_length": 24,
+      "default": "default"
+    },
+    "crouch": {
+      "type": "string",
+      "name": "Crouch",
+      "max_length": 24,
+      "default": "69"
+    }
+  },
+  "resources": "resources"
+}

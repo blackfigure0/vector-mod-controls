@@ -1,0 +1,17 @@
+{
+  "version": 4,
+  "configurePresets": [{
+    "name": "windows-x86",
+    "generator": "Visual Studio 17 2022",
+    "architecture": "Win32",
+    "binaryDir": "${sourceDir}/out/windows-x86"
+  }],
+  "buildPresets": [
+    {"name": "debug", "configurePreset": "windows-x86", "configuration": "Debug"},
+    {"name": "release", "configurePreset": "windows-x86", "configuration": "Release"}
+  ],
+  "testPresets": [
+    {"name": "debug", "configurePreset": "windows-x86", "configuration": "Debug", "output": {"outputOnFailure": true}},
+    {"name": "release", "configurePreset": "windows-x86", "configuration": "Release", "output": {"outputOnFailure": true}}
+  ]
+}
